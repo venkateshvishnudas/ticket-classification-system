@@ -1,6 +1,6 @@
 from models import Ticket, ClassifiedTicket
 import csv
-from typing import List, Dict
+from typing import List
 
 def parse_csv(csv_content: str) -> List[Ticket]:
     reader = csv.DictReader(csv_content.splitlines())
