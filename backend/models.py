@@ -1,5 +1,5 @@
-from pydantic import BaseModel, Field
-from typing import List, Dict
+from pydantic import BaseModel
+from typing import List
 
 class Ticket(BaseModel):
     ticket_id: str
